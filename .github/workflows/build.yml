@@ -9,6 +9,6 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
-      - run: unzip -o blockbot.zip && cd blockbot && gradle assembleDebug
+      - run: unzip -o bot2.zip && cd blockbot && gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: BlockBot, path: blockbot/app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: BlockBot2, path: blockbot/app/build/outputs/apk/debug/app-debug.apk }
